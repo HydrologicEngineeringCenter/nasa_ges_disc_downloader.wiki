@@ -19,7 +19,7 @@ Download the **nasa_ges_disc_downoader.exe** artifact. You can get the latest re
 5. Select _Download links list_ to get a text file of links. Save the links list to a local directory. I saved mine to _C:/Temp/gpm_.
 ![](https://github.com/HydrologicEngineeringCenter/nasa_ges_disc_downloader/blob/master/images/gpm_download_links_list.png)
 
-6. Now use the NASA GES DISC Downloader utility to download links from the list. For this example I put a copy of nasa_ges_disc_downloader.exe in C:/Temp/gpm.
+6. Now use the NASA GES DISC Downloader utility to download links from the list. For this example I put a copy of **nasa_ges_disc_downloader.exe** in _C:/Temp/gpm_.
 
 Program arguments are:<br/>
 -l, --path_to_links : text file having list of download links<br/>
