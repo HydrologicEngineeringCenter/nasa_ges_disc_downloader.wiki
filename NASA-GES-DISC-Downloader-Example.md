@@ -37,7 +37,7 @@ Be sure to use your credentials for username and password. You can execute the c
 After executing the command, files should start downloading:
 ![](https://github.com/HydrologicEngineeringCenter/nasa_ges_disc_downloader/blob/master/images/gpm_files_downloaded.png)
 
-Once the files have downloaded, you can read them in to HEC-DSS with [vortex](https://github.com/HydrologicEngineeringCenter/Vortex).
+Once the files have downloaded, you can read data in to HEC-DSS with [vortex](https://github.com/HydrologicEngineeringCenter/Vortex).
 
 
 
