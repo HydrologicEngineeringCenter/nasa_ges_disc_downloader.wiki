@@ -21,7 +21,7 @@ Download the **nasa_ges_disc_downoader.exe** artifact. You can get the latest re
 
 6. Now use the NASA GES DISC Downloader utility to download links from the list. For this example I put a copy of nasa_ges_disc_downloader.exe in C:/Temp/gpm.
 
-Program arguments are:
+Program arguments are:<br/>
 -l, --path_to_links : text file having list of download links<br/>
 -d, --destination : download location of files<br/>
 -u, --username : NASA Earthdata username<br/>
