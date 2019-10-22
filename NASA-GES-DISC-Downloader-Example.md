@@ -16,7 +16,7 @@ Download the **nasa_ges_disc_downoader.exe** artifact. You can get the latest re
 4. Select a subset of the data. In this case I selected dates for September 2017. I drew a spatial subset polygon over the continental United States. I selected the calibrated precipitation parameter: _precipitationCal_. I selected the _HDF5_ file format.
 ![](https://github.com/HydrologicEngineeringCenter/nasa_ges_disc_downloader/blob/master/images/gpm_subset.png)
 
-5. Select _Download links list_ to get a text file of links. Save the links list to a local directory. I saved my to _C:/Temp/gpm_.
+5. Select _Download links list_ to get a text file of links. Save the links list to a local directory. I saved mine to _C:/Temp/gpm_.
 ![](https://github.com/HydrologicEngineeringCenter/nasa_ges_disc_downloader/blob/master/images/gpm_download_links_list.png)
 
 6. Now use the NASA GES DISC Downloader utility to download links from the list. For this example I put a copy of nasa_ges_disc_downloader.exe in C:/Temp/gpm.
