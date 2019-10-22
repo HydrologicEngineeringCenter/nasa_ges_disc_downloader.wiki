@@ -32,7 +32,7 @@ An example command:
 ```bat
 nasa_ges_disc_downloader -l=C:/Temp/gpm/subset_GPM_3IMERGHH_06_20191022_174009.txt -d=C:/Temp/gpm -u=majortom -p=rocketman321 -n=10
 ```
-You can also create a batch file with this command.
+Be sure to use your credentials for username and password. You can execute the command from the command line or create a batch script.
 
 After executing the command, files should start downloading:
 ![](https://github.com/HydrologicEngineeringCenter/nasa_ges_disc_downloader/blob/master/images/gpm_files_downloaded.png)
